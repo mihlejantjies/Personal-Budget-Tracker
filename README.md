@@ -78,10 +78,6 @@ After all sections have run, 9 rows remain.
 - For deletes, run `BEGIN TRANSACTION` and the `DELETE` first, check the row count, then run `COMMIT` or `ROLLBACK`.
 - Duplicates are rows with the same title, category, amount, type and date. The lowest `id` is kept. Check that matches are not two real purchases before deleting.
 
-## Testing
-
-The query logic and expected results were checked in SQLite, with the table definition adapted. The script has not yet been run on SQL Server.
-
 ## Possible improvements
 
 - Add an `is_paid BIT` column instead of recording payment status in `notes`.
